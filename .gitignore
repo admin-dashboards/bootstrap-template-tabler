@@ -10,7 +10,6 @@ node_modules/
 /_site/
 /.cache/
 
-.vscode/
 
 /_gh_pages/
 /site/docs/**/dist/
@@ -19,3 +18,4 @@ node_modules/
 /svg-tmp/
 /components/
 /percy.sh
+config.bat
